@@ -117,7 +117,6 @@ USE_TZ = True
 
 STATIC_URL = 'static/'
 
-# NECESSARY: This tells Django where to find static files
 STATICFILES_DIRS = [
     BASE_DIR / 'static',
 ]
